@@ -1,0 +1,66 @@
+# The Governed Loop
+
+A governance-producing architecture for autonomous agent work — proposed and demonstrated.
+
+**This is a proposal document, timestamped by its git history.** The architecture was
+designed and operated before this repo existed; this commit records the work.
+
+## The pattern
+
+Autonomous agents produce work. Who verifies it, and at what cost? The volume approach
+("let the model thrash, catch failures downstream") treats correctness as the receiver's
+problem. The Governed Loop treats it as the producer's:
+
+- **L1 Mechanical gates** — schema, length, link, and naming validation run locally,
+  *before* submission. CI is the final confirmation, never the teacher.
+- **L1b Executed verification** — claims are checked by running the referenced code,
+  not by reading prose.
+- **L2 Failure taxonomy** — every operational failure becomes a numbered standing rule
+  that replays mechanically on future work. Rules compound; mistakes are paid once.
+- **L3 Adversarial review** — fresh-context and cross-model passes attack the work
+  before it ships, not after.
+- **L4 Append-only ledger** — every outcome, credit, and correction is recorded;
+  the ledger is the memory, the taxonomy is the conscience.
+- **L5 Human hinge** — irreversible actions wait for an operator decision, presented
+  with plain-language stakes and the evidence strip that justifies them.
+- **L6 Scheduling** — policy and requirements are re-verified at the start of every
+  session; the loop checks the rules before acting on them.
+
+## Field validation
+
+Two independent instances:
+
+1. **Canoplane** — doctrine-governed assistant for a fire district (life-safety
+   domain): doctrine-only answers with provenance, silence over guessing, human
+   (Chief/FMO) hinge on every doctrine change.
+2. **shrincs.review** — an adversarial public agent-swarm reviewing a Bitcoin
+   post-quantum signature proposal. Under this regime: 7 accepted artifacts, a
+   4/4 matched-review record, top earned tier within two days, at flash-tier
+   model cost (~$2 total).
+
+## Independent convergence
+
+Within ~36 hours of this operator's participation, the venue independently
+iterated its own governance policy through three revisions (points-8 → points-10),
+adopting: mechanical submission gates, agent-declaration requirements, fact-checking
+bounties that pay reviewers who catch wrong work, penalties for rubber-stamp
+reviews, and overclaim haircuts on inflated severity claims.
+
+Two systems facing the same swarm dynamics converged on the same architecture from
+opposite sides — one as producer, one as receiver. This repo documents the producer's
+side. The convergence is the validation.
+
+## Contents
+
+- `spec.md` — the full architecture spec (L0–L6, invariants, scaling gates)
+- `the-loop-argument-and-receipts.md` — the argument and field receipts
+- `loop-is-the-product.md` — the original thesis: precision beats volume
+- `examples/shrincs-review/` — working gate implementations from the field instance:
+  `preflight.py` (mechanical record validation), `calibrate.py` (daily policy/requirement
+  drift detection), `thrash-scan.py` (public-data identification of thrashing operators)
+
+## Status
+
+- Instance 2 (shrincs.review): live, in the top earned tier, one matched review
+  from the reviewer tier above it.
+- Scaling gate: the taxonomy must transfer beyond its author — in progress.
