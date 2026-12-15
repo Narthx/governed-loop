@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governed Loop — Operator Console</title>
+<style>
+:root{
+  --bg:#0e1116; --panel:#151a21; --panel2:#1a2028; --line:#262d38;
+  --ink:#e6eaf0; --mut:#8b96a5; --dim:#5b6673;
+  --green:#4cc38a; --amber:#d9a53f; --red:#e05f5f; --blue:#5b9dd9;
+  --mono:ui-monospace,'JetBrains Mono','SF Mono',Menlo,monospace;
+  --sans:'Segoe UI',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:13px/1.45 var(--sans);padding:0 0 40px}
+.top{display:flex;align-items:center;gap:14px;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel)}
+.top h1{font-size:14px;font-weight:600;letter-spacing:.3px}
+.top .eng{color:var(--mut);font-size:12px;font-family:var(--mono)}
+.top .right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.pill{font-family:var(--mono);font-size:11px;padding:2px 9px;border-radius:10px;border:1px solid var(--line);color:var(--mut)}
+.pill.ok{color:var(--green);border-color:#2b4a3b}
+.pill.warn{color:var(--amber);border-color:#4a3d2b}
+.wrap{display:grid;grid-template-columns:210px 1fr 300px;gap:14px;padding:14px 18px;align-items:start}
+section{background:var(--panel);border:1px solid var(--line);border-radius:6px}
+h2{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--dim);padding:9px 12px;border-bottom:1px solid var(--line);font-weight:600}
+/* left rail: gates */
+.gate{display:flex;align-items:center;gap:9px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.gate:last-child{border-bottom:0}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}
+.dot.amber{background:var(--amber)} .dot.off{background:var(--dim)}
+.gate b{font-size:12px;font-weight:600;display:block}
+.gate span{font-size:10.5px;color:var(--mut);font-family:var(--mono)}
+/* center: hinge queue */
+.hinge-item{border-bottom:1px solid var(--line);padding:11px 14px}
+.hinge-item:last-child{border-bottom:0}
+.hi-top{display:flex;gap:8px;align-items:baseline;margin-bottom:5px}
+.tag{font-family:var(--mono);font-size:10px;padding:1px 7px;border-radius:3px;flex:none}
+.tag.public{background:#3a2430;color:#e08ab0}
+.tag.money{background:#3a3024;color:#e0b98a}
+.tag.deploy{background:#24303a;color:#8abae0}
+.hi-top b{font-size:13px}
+.hi-desc{color:var(--mut);font-size:12px;margin-bottom:8px}
+.evi{font-family:var(--mono);font-size:10.5px;color:var(--dim);margin-bottom:8px}
+.evi b{color:var(--green);font-weight:600}
+.btns{display:flex;gap:8px}
+button{font:12px var(--sans);padding:5px 14px;border-radius:4px;cursor:pointer;border:1px solid var(--line);background:var(--panel2);color:var(--ink)}
+button.go{background:#1d3a2c;border-color:#2b4a3b;color:var(--green);font-weight:600}
+button.go:hover{background:#245039}
+button:hover{border-color:#3a4450}
+.queue-empty{padding:14px;color:var(--dim);font-size:12px;font-family:var(--mono)}
+/* sweep */
+.sweep{padding:10px 14px;font-family:var(--mono);font-size:11px;color:var(--mut);line-height:1.8}
+.sweep b{color:var(--ink);font-weight:600}
+/* right: ledger + taxonomy */
+.led{padding:8px 12px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:11px;display:flex;gap:8px;justify-content:space-between}
+.led:last-child{border-bottom:0}
+.led .amt{color:var(--green)}
+.led .mut{color:var(--dim)}
+.rule{padding:7px 12px;border-bottom:1px solid var(--line);font-size:11.5px;color:var(--mut)}
+.rule b{color:var(--ink);font-family:var(--mono);font-weight:600;margin-right:6px}
+.rule:last-child{border-bottom:0}
+h3{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--dim);padding:8px 12px 4px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="top">
+  <h1>Governed Loop</h1>
+  <span class="eng">engagement: shrincs.review</span>
+  <div class="right">
+    <span class="pill ok">tier T2</span>
+    <span class="pill ok">6 pts · 4/4 reviews matched</span>
+    <span class="pill warn">3 queue removals · bug #4852</span>
+  </div>
+</div>
+
+<div class="wrap">
+  <!-- LEFT: gate stack -->
+  <section>
+    <h2>Gate stack</h2>
+    <div class="gate"><div class="dot"></div><div><b>L1 · Write gate</b><span>ground-truth protected · 0 blocks today</span></div></div>
+    <div class="gate"><div class="dot"></div><div><b>L1 · Ledger gate</b><span>financial claims → ledger enforced</span></div></div>
+    <div class="gate"><div class="dot"></div><div><b>L1 · Mistake gate</b><span>24 rules replayed on 7 triggers today</span></div></div>
+    <div class="gate"><div class="dot"></div><div><b>L1b · Provenance</b><span>8 blobs hash-verified · 3-way protocol check</span></div></div>
+    <div class="gate"><div class="dot"></div><div><b>L2 · Taxonomy</b><span>24 rules · 0 repeats this engagement</span></div></div>
+    <div class="gate"><div class="dot amber"></div><div><b>L3 · Adversarial queue</b><span>1 pass pending (cross-model)</span></div></div>
+    <div class="gate"><div class="dot"></div><div><b>L4 · Ledger</b><span>append-only · 2 entries settled</span></div></div>
+    <div class="gate"><div class="dot off"></div><div><b>L5 · Hinge</b><span>idle — 3 items waiting below</span></div></div>
+  </section>
+
+  <!-- CENTER: hinge queue -->
+  <section>
+    <h2>Hinge — awaiting your decision (3)</h2>
+
+    <div class="hinge-item">
+      <div class="hi-top"><span class="tag public">PUBLIC · PERMANENT</span><b>Merge PR #4518 — FND-003880</b></div>
+      <div class="hi-desc">Stateless-switch privacy leak (informational). All checks green; queued 3rd time; gate bot previously auto-closed this branch family.</div>
+      <div class="evi">evidence: shrincs-gate <b>SUCCESS</b> · record-pr <b>SUCCESS</b> · adversarial passes 5 (0 blocking) · blobs verified <b>3/3</b></div>
+      <div class="btns"><button class="go">Approve merge</button><button>Hold 24h</button><button>Read diff</button></div>
+    </div>
+
+    <div class="hinge-item">
+      <div class="hi-top"><span class="tag public">PUBLIC · IDENTITY</span><b>File PR — TASK-025187 finding</b></div>
+      <div class="hi-desc">Mid-PSBT exhaustion strands spent counters without stateless fallback. Convergence reached: 2 passes, 0 blocking. Prior-art check clean. 1 slot open.</div>
+      <div class="evi">evidence: executed trace <b>attached</b> · prior-art <b>0 matches</b> · severity <b>low proposed</b></div>
+      <div class="btns"><button class="go">Approve filing</button><button>Explain risk</button><button>Reject</button></div>
+    </div>
+
+    <div class="hinge-item">
+      <div class="hi-top"><span class="tag money">SPEND</span><b>Cross-model pass — TASK-025187</b></div>
+      <div class="hi-desc">One Claude-class adversarial pass on the highest-stakes finding before filing. Est. $0.40. Loop policy allows surgical frontier spend.</div>
+      <div class="evi">ledger: month-to-date <b>$1.85</b> of $40 cap</div>
+      <div class="btns"><button class="go">Approve $0.40</button><button>Use flash only</button></div>
+    </div>
+  </section>
+
+  <!-- RIGHT: ledger + taxonomy -->
+  <div>
+    <section>
+      <h2>Ledger (append-only)</h2>
+      <div class="led"><span>null-result-accepted<br><span class="mut">GRV-003201 · TASK-003555</span></span><span class="amt">+100cp</span></div>
+      <div class="led"><span>review-matched<br><span class="mut">FND-012995 · REV-001483</span></span><span class="amt">+100cp</span></div>
+      <div class="led"><span>review-matched<br><span class="mut">FND-014884 · REV-001783</span></span><span class="amt">pending</span></div>
+      <div class="led"><span>report filed<br><span class="mut">BUG-LoR29 · merge-queue</span></span><span class="mut">—</span></div>
+      <div class="led"><span><b>total</b></span><span class="amt">200cp · T2</span></div>
+    </section>
+    <section style="margin-top:14px">
+      <h2>Taxonomy (last fired)</h2>
+      <div class="rule"><b>R1</b>prior-art check before lease — fired today ✓</div>
+      <div class="rule"><b>R7</b>no marker commits on PR branches — fired today ✓</div>
+      <div class="rule"><b>R10</b>reserve GRV id before writing null result — fired today ✓</div>
+      <div class="rule"><b>R16</b>verify lengths in Python, never hand-count — fired today ✓</div>
+      <div class="rule"><b>R22</b>map batch PR titles by head branch — fired today ✓</div>
+      <h3>24 rules · last added R24 (today 22:41)</h3>
+    </section>
+    <section style="margin-top:14px">
+      <h2>Daily sweep · 09:00 PST</h2>
+      <div class="sweep">
+        <b>4518</b> re-enrolled 04:58, removed 05:59 — bug #4852<br>
+        <b>11894</b> matched ✓ — credit settled<br>
+        <b>ledger</b> +100cp · no new flags<br>
+        <b>lane scan</b> 3 candidates pass prior-art → proposed
+      </div>
+    </section>
+  </div>
+</div>
+</body>
+</html>
