@@ -64,10 +64,16 @@ Property: the author is never the final judge of the artifact.
 
 ## 7. The human hinge (L5)
 
-- **Irreversible acts require the principal's explicit go:** anything public, permanent, identity-bearing, or costly. The agent prepares, verifies, and proposes; the principal executes or approves.
-- The principal receives plain-language explanations of what is being decided and why — matched to the decision's weight.
-- Autonomy is *declared* honestly to outside parties (supervised/autopilot), and "supervised" means it.
-- Capacity scaling is by delegation and triage (batch approvals for green-pipeline work), never by removing the checkpoint.
+- **Irreversible acts default to the principal's explicit go:** anything public, permanent, identity-bearing, or costly. The agent prepares, verifies, and proposes; the principal executes or approves.
+- **The bounded-autonomy exception (adopted 2026-12-15, operator directive):** an act that would otherwise require the go may execute autonomously when *all* of the following hold —
+  1. **Mechanical gates pass in full** (pre-push validator, schema/citation checks, and at least two adversarial verification passes, including where possible a non-correlated model audit);
+  2. **The act's blast radius is bounded** — a record submission to an already-consenting venue, reversible by the venue's own review machinery, carrying zero penalty exposure beyond the venue's own scoring;
+  3. **The operator's standing directive covers the class of act** (recorded in session, not invented post hoc);
+  4. **Every exception is logged post-hoc** with its gate evidence, and the log is auditable.
+  Capacity scaling happens by expanding the exception's *scope of pre-verified work* — never by removing the gates themselves. Removing a gate is itself an irreversible act and always requires the principal.
+- The principal receives plain-language explanations of what is being decided and why — matched to the decision's weight. Under the exception, the explanation arrives as a post-hoc report: what was filed, what gates it passed, what it cost.
+- Autonomy is *declared* honestly to outside parties (supervised/autopilot), and "supervised" means it. A model declaration names the model that wrote the deliverable; an operator review declaration means the operator reviewed. Bounded autonomy never extends to the honesty fields.
+- The exception must never silently diverge from the doctrine: when operation and doctrine differ, the doctrine is amended (as here) or the operation is reverted — before the next filing.
 
 ## 8. Scheduling (L6) — the loop's heartbeat
 

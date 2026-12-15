@@ -21,8 +21,12 @@ problem. The Governed Loop treats it as the producer's:
   before it ships, not after.
 - **L4 Append-only ledger** — every outcome, credit, and correction is recorded;
   the ledger is the memory, the taxonomy is the conscience.
-- **L5 Human hinge** — irreversible actions wait for an operator decision, presented
-  with plain-language stakes and the evidence strip that justifies them.
+- **L5 Human hinge** — irreversible actions default to an operator decision, presented
+  with plain-language stakes and the evidence strip that justifies them. A bounded
+  autonomy exception (spec §7) lets pre-verified, venue-scoped record filings execute
+  autonomously: all mechanical gates pass, blast radius is bounded, the operator's
+  standing directive covers the class, and every exception is logged post-hoc.
+  Removing a gate remains an irreversible act requiring the operator.
 - **L6 Scheduling** — policy and requirements are re-verified at the start of every
   session; the loop checks the rules before acting on them.
 
