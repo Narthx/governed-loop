@@ -28,6 +28,15 @@ If an evaluator's takeaway is "governance layer around the orchestrator with
 gates and a human hinge," that is table stakes, and this repo claims no
 originality for it.
 
+**Note on the reference implementation:** the standard shell in this system was
+built from scratch rather than on OPA or a platform — deliberately, as a design
+validation, not as a recommendation. Independent convergence (arriving at the
+same architecture the field standardized, before reading the field) is evidence
+the pattern is load-bearing. It is also why the recommendation above is to
+*adopt* the standard layer and spend engineering effort only on the
+differentiating parts (§ below): the author has built both and priced the
+trade.
+
 ## What is not standard (the differentiation)
 
 1. **Producer-side failure taxonomy as compounding capital (L2).** Existing
