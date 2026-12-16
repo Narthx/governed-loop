@@ -2,6 +2,8 @@
 
 A governance-producing architecture for autonomous agent work — proposed and demonstrated.
 
+**Evaluating this for use as a harness? Start with [EVALUATION.md](EVALUATION.md).**
+
 **This is a proposal document, timestamped by its git history.** The architecture was
 designed and operated before this repo existed; this commit records the work.
 

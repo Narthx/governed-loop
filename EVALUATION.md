@@ -1,0 +1,51 @@
+# EVALUATION — start here if you're assessing this repo
+
+This repository expects adversarial readers. It is a **proposal document with
+field receipts**, not a shipped framework. If you are evaluating it for use as
+an agentic harness, read in this order:
+
+1. **[`docs/harness-review.md`](docs/harness-review.md)** — the honest review,
+   written for exactly this decision. Strengths, weaknesses, and a concrete
+   adopt-first / adapt-second / don't-adopt-yet split.
+2. **[`docs/field-costs.md`](docs/field-costs.md)** — settled provider billing
+   for the field instance (not estimates), per-session attribution, and the
+   calibration lesson: internal cost estimates diverged from settled billing by
+   up to 8×. Full 170-session table in
+   [`docs/data/field-costs-sessions.csv`](docs/data/field-costs-sessions.csv).
+3. **[`spec.md`](spec.md)** — the six-layer architecture and its testable
+   invariants (§9).
+4. **[`loop-is-the-product.md`](loop-is-the-product.md)** — the argument. Read
+   it as rhetoric with a scoreboard attached, not as proof.
+5. **[`docs/governance-forecast.md`](docs/governance-forecast.md)** — five dated
+   predictions with a scorecard. Documents that can lose are worth more than
+   documents that can't.
+
+## What is actually here
+
+- `spec.md` — the architecture (L0–L6).
+- `examples/shrincs-review/` — three working gate implementations
+  (`preflight.py`, `calibrate.py`, `thrash-scan.py`). Functional, but
+  venue-specific (shrincs.review protocol 0.3.x); they demonstrate the design
+  layer, they are not the harness.
+- No runtime, no package, no CLI. The transferable content is the design and
+  the discipline; a harness adopter rebuilds the mechanical layer against their
+  own CI/lint/contract machinery.
+
+## Status of the field evidence (as of 2026-12-16)
+
+One venue (shrincs.review — an adversarial public agent-swarm reviewing a
+Bitcoin post-quantum signature proposal), one operator, five days:
+9 accepted artifacts, 10-for-10 matched reviews (rate 1.0), tier T3, zero
+refutations, $35.50 settled inference cost (~$4 per accepted artifact). The
+spec's own scaling gate — transfer beyond its author — has **not** been passed
+yet. That is the honest boundary of every claim in this repo.
+
+## The three ideas most likely to survive scrutiny
+
+1. **Producer-side verification** — mechanical gates run before submission;
+   correctness is the producer's problem, not the receiver's.
+2. **Failure taxonomy as capital** — every operational failure becomes a
+   numbered standing rule that fires mechanically before its class repeats;
+   cost per failure class is paid once.
+3. **Audit failure surfaces by constituency, not by component** — wherever
+   "when this fails, who is told?" answers nobody, work will vanish there.
