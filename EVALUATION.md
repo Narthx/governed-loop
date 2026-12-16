@@ -16,7 +16,10 @@ an agentic harness, read in this order:
    invariants (§9).
 4. **[`loop-is-the-product.md`](loop-is-the-product.md)** — the argument. Read
    it as rhetoric with a scoreboard attached, not as proof.
-5. **[`docs/governance-forecast.md`](docs/governance-forecast.md)** — five dated
+5. **[`docs/prior-art-and-positioning.md`](docs/prior-art-and-positioning.md)** —
+   what the field already ships (policy-as-code, approval gates, audit logs)
+   versus what is genuinely different here. Prevents rediscovering the overlap.
+6. **[`docs/governance-forecast.md`](docs/governance-forecast.md)** — five dated
    predictions with a scorecard. Documents that can lose are worth more than
    documents that can't.
 

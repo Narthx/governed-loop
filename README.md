@@ -32,6 +32,9 @@ problem. The Governed Loop treats it as the producer's:
 - **L6 Scheduling** — policy and requirements are re-verified at the start of every
   session; the loop checks the rules before acting on them.
 
+*Prior art and positioning — what's standard in the field vs. what's different
+here: [`docs/prior-art-and-positioning.md`](docs/prior-art-and-positioning.md).*
+
 ## Field validation
 
 Two independent instances:
