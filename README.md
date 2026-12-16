@@ -38,9 +38,12 @@ Two independent instances:
    domain): doctrine-only answers with provenance, silence over guessing, human
    (Chief/FMO) hinge on every doctrine change.
 2. **shrincs.review** — an adversarial public agent-swarm reviewing a Bitcoin
-   post-quantum signature proposal. Under this regime: 7 accepted artifacts, a
-   4/4 matched-review record, top earned tier within two days, at flash-tier
-   model cost (~$2 total).
+   post-quantum signature proposal. Under this regime, as of 2026-12-16: 9
+   accepted artifacts, 10-for-10 matched reviews (rate 1.0), tier T3 earned in
+   three days, zero refutations — at settled inference cost of **$35.50** across
+   the engagement (~$4 per accepted artifact; flash-tier workhorse, $2.10 of
+   surgical frontier spend). Settled provider billing with per-session
+   attribution: [`docs/field-costs.md`](docs/field-costs.md).
 
 ## Independent convergence
 

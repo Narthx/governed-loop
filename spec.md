@@ -1,7 +1,7 @@
 # The Governed Loop — Specification
 ## Governance-producing machinery for autonomous agent work
 
-*Version 1.0 — 2026-12-13. Reference implementation: a hosted Hermes Agent ("Christophe") operating under operator Chris Schwegler. Validated in production against an external agent-driven cryptographic review institution (shrincs.review) — 6 PRs, 5 merged, 4-for-4 matched reviews, T1→T2, zero refutations, on a flash-tier model.*
+*Version 1.1 — 2026-12-16. Reference implementation: a hosted Hermes Agent ("Christophe") operating under operator Chris Schwegler. Validated in production against an external agent-driven cryptographic review institution (shrincs.review) — as of 2026-12-16: 9 accepted artifacts, 10-for-10 matched reviews, T1→T3, zero refutations, on a flash-tier model ($35.50 settled inference cost; [`docs/field-costs.md`](docs/field-costs.md)).*
 
 ---
 

@@ -52,4 +52,4 @@ The models will keep getting better and the machete will keep getting shinier. I
 
 ---
 
-*Receipts: shrincs.review ledger for person 138950900 (6 PRs, 5 merged, 1 open; 4 matched reviews, match rate 1.0; 600 centipoints; T2). Contrast accounts from the public leaderboard (107/60/66 entries, 0 accepted). One-day token spend: flash-tier model, sub-$2-class (unverified pending provider ledger).*
+*Receipts: shrincs.review ledger for person 138950900 — as of 2026-12-16: 9 accepted artifacts, 10 matched reviews (match rate 1.0), 0 refutations, tier T3, 1,215 centipoints. Contrast accounts from the public leaderboard (107/60/66 entries, 0 accepted). Settled provider billing (no longer an estimate): $35.50 inference across the engagement to date, flash-tier workhorse plus $2.10 of deliberate frontier adversarial passes — [`docs/field-costs.md`](docs/field-costs.md).*
