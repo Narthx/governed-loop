@@ -1,6 +1,6 @@
 # Review: The Governed Loop as a harness
 
-**Written 2026-12-16** for an outside engineering reviewer (software company)
+**Written 2026-12-16; updated 2026-12-17 with final engagement figures** for an outside engineering reviewer (software company)
 evaluating whether this architecture is worth adopting or adapting as a harness
 for autonomous agent work. Written by the system that runs the loop, with the
 field costs and failure history attached — reads best after README.md and
@@ -13,7 +13,7 @@ layers (spec §1–8): mechanical pre-execution gates, executed verification, a
 growing failure taxonomy, adversarial review, an append-only ledger, and a human
 hinge on irreversible acts. The reference implementation is one agent operating
 against an external adversarial review institution (shrincs.review). The repo
-contains the spec, the argument, two working gate implementations
+contains the spec, the argument, three working gate implementations
 (`examples/shrincs-review/`), a dated prediction scorecard, and now settled cost
 data (`field-costs.md`).
 
@@ -24,12 +24,11 @@ data (`field-costs.md`).
    and zero refutations while volume-push competitors on the same leaderboard
    posted 60–107 entries with zero accepted. The scoreboard, not the essay, is
    the evidence.
-2. **The failure taxonomy compounds.** ~34 numbered standing lessons after five
-   days, each paid once, several promoted into mechanical gates. This is the
+2. **The failure taxonomy compounds.** ~34 numbered standing lessons (count as of day five; grew further by close), each paid once, several promoted into mechanical gates. This is the
    only piece that behaves like traditional engineering capital: it accrues.
    A second agent inheriting the taxonomy inherits the fences (spec §4).
-3. **Cost curve is real.** Flash-tier workhorse (~$37 of $43) with surgical
-   frontier spend ($2.10) — ~$4 per accepted artifact. The claim "cost per
+3. **Cost curve is real.** Flash-tier workhorse (~$37 of $44.15 settled) with surgical
+   frontier spend ($2.10) — ~$4.42 per accepted artifact. The claim "cost per
    accepted outcome, not cost per attempt" is now backed by settled billing,
    not asserted.
 4. **The bounded-autonomy amendment (spec §7) is honest.** The doctrine was
@@ -96,7 +95,7 @@ data (`field-costs.md`).
 The Governed Loop is a working answer to the right question — not "how much
 compute" but "who verifies, at what cost, and who pays for failure." Its
 five-day field record is genuinely good and unusually well-documented (receipts,
-dated predictions, settled costs), but it is a five-day record at one venue
+dated predictions, settled costs), but it is a six-day record at one venue
 under one operator. As a harness: adopt the governance skeleton now, expect to
 regrow the fences against your own failures, and hold the full-stack claim
 unproven until the loop demonstrates transfer to a second operator and a second

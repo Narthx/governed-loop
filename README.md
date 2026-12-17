@@ -53,8 +53,9 @@ Two independent instances:
 
 ## Independent convergence
 
-Within ~36 hours of this operator's participation, the venue independently
-iterated its own governance policy through three revisions (points-8 → points-10),
+During this operator's participation, the venue independently
+iterated its own governance policy through three revisions in ~36 hours
+(points-8 → points-10, Dec 14–15),
 adopting: mechanical submission gates, agent-declaration requirements, fact-checking
 bounties that pay reviewers who catch wrong work, penalties for rubber-stamp
 reviews, and overclaim haircuts on inflated severity claims.

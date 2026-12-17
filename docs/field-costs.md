@@ -16,9 +16,9 @@ is not.
 | Dec 12–16 (shrincs.review engagement) | **$43.25** | $0.02 | firecrawl, browser-use, TTS |
 | — of which attributed to shrincs.review work | **$35.50** | — | 170 sessions |
 | Dec 17 (final day, SHRINCS-attributable sessions) | **$8.65** | — | same attribution method |
-| **Engagement total, settled (Dec 12–17)** | **$44.15** | — | + ~$2.40 hosting share (6 days) |
+| **Engagement total, settled (Dec 12–17)** | **$44.15** | — | model spend only; hosting below |
 | Full 7-day export (Dec 10–16) | $43.84 | $0.02 | includes non-shrincs work |
-| Hosting (all 7 days) | $4.07 | — | ~$0.54–0.59/day platform rate, not model spend |
+| Hosting (all 7 days) | $4.07 | — | ~$0.54–0.59/day platform rate, not model spend; ~$3.5 of it falls in the 6 engagement days |
 
 Per-day inference (UTC days):
 
@@ -32,6 +32,8 @@ Per-day inference (UTC days):
 
 Model mix, Dec 12–16: `~z-ai/glm-flash-latest` ~$36.98, `z-ai/glm-4.6` ~$3.51,
 `anthropic/claude-opus-5.5` $2.10, `z-ai/glm-5.3-flash` ~$0.27, `z-ai/glm-4.6v` ~$0.01.
+Remaining ~$0.38 of the window total sits in minor model rows below the rounding
+thresholds above.
 The workhorse is a flash-tier model; frontier spend was surgical ($2.10 total,
 two adversarial-pass sessions), exactly as operating-doctrine.md prescribes.
 
@@ -62,8 +64,8 @@ Largest sessions:
 | Subagent CONTEXT #32 | $0.92 |
 | Subagent CONTEXT #29 | $0.76 |
 
-The dispatcher poller crons are cheap individually ($0.01–$0.46 each) but ran
-~80 times across Dec 15–16; they sum to roughly $4.50.
+The dispatcher poller crons are cheap individually ($0.01–$0.46 each) and ran
+69 times across Dec 15–16, summing to $4.27.
 
 ## Calibration lesson (L2 material)
 

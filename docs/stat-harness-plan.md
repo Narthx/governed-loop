@@ -35,3 +35,18 @@ weakening (the dual-EC pattern).
   contributor code outside the pinned blobs (F2).
 - Every claim must be reproducible from the harness file + pinned blob.
 - Runner tags: stat-harness (own lane, no dispatcher lease needed).
+
+
+## Threat-model recalibration (2026-12-17, why this lane was deferred)
+
+The plan above was written importing the ECDSA nonce-bias threat model. On
+review it does not transfer to this construction: SHRINCS is hash-based
+(HMAC-SHA256 / SHA-256 foundations), so the randomizer R has no algebraic
+link to the secret key — biased nonces do not yield key recovery the way
+they do in ECDSA. The statistical-harness class is therefore a quality /
+precedence lane (implementation divergence, index bias, first executed-
+evidence record), not a critical security check. The scheme's real risks —
+spec divergence and spec-level weaknesses (the dual-EC pattern) — live in
+spec/proof re-derivation territory, which is the lead-research lane's job.
+Deferred to after the economics checkpoint; see the operator discussion of
+2026-12-17.

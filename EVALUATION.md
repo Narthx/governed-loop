@@ -12,7 +12,7 @@ an agentic harness, read in this order:
    calibration lesson: internal cost estimates diverged from settled billing by
    up to 8×. Full 170-session table in
    [`docs/data/field-costs-sessions.csv`](docs/data/field-costs-sessions.csv).
-3. **[`spec.md`](spec.md)** — the six-layer architecture and its testable
+3. **[`spec.md`](spec.md)** — the six governance layers (L1–L6, on the L0 substrate) and their testable
    invariants (§9).
 4. **[`loop-is-the-product.md`](loop-is-the-product.md)** — the argument. Read
    it as rhetoric with a scoreboard attached, not as proof.

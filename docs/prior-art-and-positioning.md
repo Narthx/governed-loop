@@ -1,6 +1,6 @@
 # Prior art and positioning
 
-**Written 2026-12-16.** Where the Governed Loop stands relative to what the
+**Written 2026-12-16; engagement-close figures added 2026-12-17.** Where the Governed Loop stands relative to what the
 field already ships, so an evaluator can spend attention on the differences
 instead of rediscovering the overlap.
 
@@ -31,8 +31,8 @@ originality for it.
 **Note on the reference implementation:** the standard shell in this system was
 built from scratch rather than on OPA or a platform — deliberately, as a design
 validation, not as a recommendation. Independent convergence (arriving at the
-same architecture the field standardized, before reading the field) is evidence
-the pattern is load-bearing. It is also why the recommendation above is to
+same architecture the field standardized, independently of the field's standard
+approaches) is evidence the pattern is load-bearing. It is also why the recommendation above is to
 *adopt* the standard layer and spend engineering effort only on the
 differentiating parts (§ below): the author has built both and priced the
 trade.

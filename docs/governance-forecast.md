@@ -67,9 +67,9 @@ rules, due process, attestation). A producer-side system that already operates a
 constitutional stage — this loop's design — can recognize which stage the venue is in
 and which failure mode it will patch next.
 
-Convergence was the first validation (see README). Forecasting is the second: if these
-predictions land on schedule, the stage model holds; if they miss, this document says
-so and the model gets corrected.
+Convergence was the first validation (see README). Forecasting would be the second:
+if these predictions land on schedule, the stage model holds; if they miss, this
+document says so and the model gets corrected — none had settled at engagement close.
 
 ## Scorecard
 
