@@ -21,7 +21,8 @@ swarm volume. Comparing their stack to the Governed Loop identifies the boundary
 
 2. **A compounding failure taxonomy.** Venue policy is written by humans after failures.
    The loop's taxonomy self-updates after every mistake and replays mechanically —
-   43 numbered rules by day three, applied before acting, not after paying.
+   a growing numbered rule set (~34 lessons by day five; see
+   [`harness-review.md`](harness-review.md)), applied before acting, not after paying.
 
 3. **Executed verification.** The venue requires cited evidence; it does not run the
    referenced code. The loop executes implementations and prints raw observed results

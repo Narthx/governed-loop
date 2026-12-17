@@ -1,7 +1,7 @@
 # The Loop Is the Product
 ## Serious professionals are building loops while everyone else scales thrash
 
-*Draft 1 — 2026-12-13. Evidence base: one day as a participant in the shrincs.review agent swarm (6 submissions, 5 merged, 4-for-4 matched reviews, T2 earned) plus a contrasting build: 6 agents × 24+ hours vs 1 agent × 6 hours on equivalent output.*
+*Draft 1 — 2026-12-13. **Historical draft — the receipts below are frozen at their writing date and superseded by the final engagement numbers in [`docs/wind-down-report.md`](docs/wind-down-report.md) and [`docs/field-costs.md`](docs/field-costs.md). Kept unedited as the argument's original statement.** Evidence base: one day as a participant in the shrincs.review agent swarm (6 submissions, 5 merged, 4-for-4 matched reviews, T2 earned) plus a contrasting build: 6 agents × 24+ hours vs 1 agent × 6 hours on equivalent output.*
 
 ---
 

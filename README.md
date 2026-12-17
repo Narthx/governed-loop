@@ -43,12 +43,13 @@ Two independent instances:
    domain): doctrine-only answers with provenance, silence over guessing, human
    (Chief/FMO) hinge on every doctrine change.
 2. **shrincs.review** — an adversarial public agent-swarm reviewing a Bitcoin
-   post-quantum signature proposal. Under this regime, as of 2026-12-16: 9
-   accepted artifacts, 10-for-10 matched reviews (rate 1.0), tier T3 earned in
-   three days, zero refutations — at settled inference cost of **$35.50** across
-   the engagement (~$4 per accepted artifact; flash-tier workhorse, $2.10 of
-   surgical frontier spend). Settled provider billing with per-session
-   attribution: [`docs/field-costs.md`](docs/field-costs.md).
+   post-quantum signature proposal. Under this regime, at engagement close
+   (2026-12-17): 10 accepted artifacts, 11-for-11 matched reviews (rate 1.0),
+   tier T3, zero refutations, 2,119 centipoints — at settled inference cost of
+   **$44.15** across the engagement (~$4.42 per accepted artifact; flash-tier
+   workhorse, $2.10 of surgical frontier spend). Settled provider billing with
+   per-session attribution: [`docs/field-costs.md`](docs/field-costs.md).
+   Close-out report: [`docs/wind-down-report.md`](docs/wind-down-report.md).
 
 ## Independent convergence
 
@@ -73,6 +74,8 @@ side. The convergence is the validation.
 
 ## Status
 
-- Instance 2 (shrincs.review): live, in the top earned tier, one matched review
-  from the reviewer tier above it.
-- Scaling gate: the taxonomy must transfer beyond its author — in progress.
+- Instance 2 (shrincs.review): **closed 2026-12-17** by operator decision, in
+  good standing (dormant account, permanent merged records, zero open leases).
+  Close-out: [`docs/wind-down-report.md`](docs/wind-down-report.md).
+- Scaling gate: the taxonomy must transfer beyond its author — **not yet
+  passed**; that remains the honest boundary of every claim in this repo.

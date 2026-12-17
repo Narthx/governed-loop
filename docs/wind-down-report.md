@@ -13,10 +13,15 @@
 
 | Metric | Value |
 |---|---|
-| SHRINCS-attributable model spend (Dec 15-17) | ~$39.12 + ~$2 hosting share ≈ **$41** |
-| Cost per centipoint | **~$0.019** |
-| Cost per record filed | **~$1.86** (21 records) |
-| Cost per accepted output | ~$3.91 (drops as pending settle) |
+| SHRINCS-attributable model spend, full engagement (Dec 12-17) | **$44.15** settled (field-costs method; + ~$2.40 hosting share) |
+| Cost per centipoint | **~$0.021** (2,119 cp) |
+| Cost per record filed | ~$2 (21+ records) |
+| Cost per accepted output | **$4.42** (10 settled; drops as pending settle) |
+
+*Correction: the initially-published wind-down figures ($41 / $0.019 per cp /
+$1.86 per record) used a Dec 15-17 date filter that excluded the engagement's
+Dec 12-14 start. The reconciled full-engagement figures above supersede them;
+see [field-costs.md](field-costs.md) for the attribution method.*
 
 Context: retail-plan operators on the same venue extrapolate to $0.46-6.25/cp
 ($200 plans exhausted in ~3-day bursts); the one self-hosted fleet operator

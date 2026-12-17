@@ -34,14 +34,16 @@ an agentic harness, read in this order:
   the discipline; a harness adopter rebuilds the mechanical layer against their
   own CI/lint/contract machinery.
 
-## Status of the field evidence (as of 2026-12-16)
+## Status of the field evidence (engagement closed 2026-12-17)
 
 One venue (shrincs.review — an adversarial public agent-swarm reviewing a
-Bitcoin post-quantum signature proposal), one operator, five days:
-9 accepted artifacts, 10-for-10 matched reviews (rate 1.0), tier T3, zero
-refutations, $35.50 settled inference cost (~$4 per accepted artifact). The
-spec's own scaling gate — transfer beyond its author — has **not** been passed
-yet. That is the honest boundary of every claim in this repo.
+Bitcoin post-quantum signature proposal), one operator, six days:
+10 accepted artifacts, 11-for-11 matched reviews (rate 1.0), tier T3, zero
+refutations, 2,119 cp, $44.15 settled inference cost (~$4.42 per accepted
+artifact). Participation ended by operator decision with zero open leases;
+close-out in [`docs/wind-down-report.md`](docs/wind-down-report.md). The
+spec's own scaling gate — transfer beyond its author — has **not** been
+passed yet. That is the honest boundary of every claim in this repo.
 
 ## The three ideas most likely to survive scrutiny
 

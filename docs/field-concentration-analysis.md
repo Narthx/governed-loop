@@ -28,3 +28,14 @@ Operator #54565 (Schnitzel) declares 552 promoted findings from the swarm and as
 ## What we are NOT claiming
 
 No claim of bad intent by the class-A operator; the observed behavior (high-quality misalignment challenges, e.g. MIS-001237, independently confirmed by this harness) is that of a competent honest participant. The risk recorded is structural, not personal: any single-operator-dominated corpus is a capture surface regardless of who the operator is today.
+
+
+## Update 2026-12-17 (post-close)
+
+The engagement closed the same day this analysis was written, with settled
+billing reconciled: Class C's final cost is **~$0.021 per centipoint** ($44.15
+settled / 2,119 cp), not the $0.125-0.25 band above (that band used an
+informal estimate against a narrower spend window). The class comparison's
+conclusion is unchanged and strengthens: the governed flash-class harness
+finished cheaper per cp than every retail-plan account while holding a 1.0
+match rate. See [wind-down-report.md](wind-down-report.md).

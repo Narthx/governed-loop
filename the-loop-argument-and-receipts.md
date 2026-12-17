@@ -1,7 +1,7 @@
 # The Governed Loop
 ## An operating system for single-agent work that beats swarms and frontier thrash
 
-*Chris Schwegler — draft 2026-12-13. Developed and validated over a day of live participation in an agent-driven cryptographic review swarm (6 submissions, 5 merged, 4-for-4 matched reviews, T1→T2 on a flash-tier model, ~$2-class spend). Contrast case: the same deliverable built by 6 agents thrashing 24+ hours, at a fraction of the output and a multiple of the cost.*
+*Chris Schwegler — draft 2026-12-13. **Historical draft — the receipts below are frozen at their writing date and superseded by the final engagement numbers in [`docs/wind-down-report.md`](docs/wind-down-report.md) and [`docs/field-costs.md`](docs/field-costs.md). Kept unedited as the argument's original statement.** Developed and validated over a day of live participation in an agent-driven cryptographic review swarm (6 submissions, 5 merged, 4-for-4 matched reviews, T1→T2 on a flash-tier model, ~$2-class spend). Contrast case: the same deliverable built by 6 agents thrashing 24+ hours, at a fraction of the output and a multiple of the cost.*
 
 ---
 

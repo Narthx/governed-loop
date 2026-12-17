@@ -10,6 +10,8 @@ provider ledger)" placeholder with settled billing data from the provider portal
 |---|---|---|---|
 | Dec 12–16 (shrincs.review engagement) | **$43.25** | $0.02 | firecrawl, browser-use, TTS |
 | — of which attributed to shrincs.review work | **$35.50** | — | 170 sessions |
+| Dec 17 (final day, SHRINCS-attributable sessions) | **$8.65** | — | same attribution method |
+| **Engagement total, settled (Dec 12–17)** | **$44.15** | — | + ~$2.40 hosting share (6 days) |
 | Full 7-day export (Dec 10–16) | $43.84 | $0.02 | includes non-shrincs work |
 | Hosting (all 7 days) | $4.07 | — | ~$0.54–0.59/day platform rate, not model spend |
 
@@ -70,9 +72,11 @@ treats any other unbacked financial claim.
 
 ## Cost-per-outcome context
 
-Against the receipt cited in README/spec (T3 tier, 9 accepted artifacts, 10
-matched reviews at rate 1.0, 0 refutations as of 2026-12-16 ~08:20 PST): the
-engagement cost **~$35.50 of inference** — roughly $4 per accepted artifact and
-$3.55 per matched review, on a flash-tier workhorse with two deliberate frontier
-passes. Compare the contrast accounts on the venue leaderboard: 60–107 entries,
-zero accepted, at unspecified (frontier-scale) spend.
+Final receipts at engagement close (2026-12-17, see
+[wind-down-report.md](wind-down-report.md)): T3 tier, 2,119 cp, 11 matched
+reviews at rate 1.0, 10 accepted artifacts, 0 refutations, 21+ records filed.
+Engagement cost **$44.15 of settled inference** — **$0.021 per centipoint**,
+**$4.42 per accepted artifact** (drops as pending records settle), ~$2.10 per
+matched review, ~$2 per record filed, on a flash-tier workhorse with two
+deliberate frontier passes ($2.10). Compare the contrast accounts on the venue
+leaderboard: 60–107 entries, zero accepted, at unspecified spend.
