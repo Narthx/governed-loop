@@ -43,7 +43,7 @@ Property: *no claim leaves the system without a check that would have caught its
 - Each engagement (and the agent generally) maintains a numbered list of standing lessons. Each lesson: the failure, the root cause, and the rule that prevents recurrence — written to fire *before* the class repeats.
 - Lessons are added the same day the failure occurs, from real events only (no hypotheticals), and are reviewed for staleness.
 - A subset is promoted into mechanical gates (§2) where patterns are machine-detectable.
-- Cross-session and cross-engagement: the taxonomy is the agent's institutional memory and is transferable — a second agent running the same taxonomy inherits the fences.
+- Cross-session and cross-engagement: the taxonomy is the agent's institutional memory and is *designed* to be transferable (the §10 transfer gate is not yet demonstrated) — a second agent running the same taxonomy inherits the fences.
 
 Property: cost per failure class is paid once. Competitors re-pay their failure classes indefinitely; the taxonomy converts them into fixed cost.
 

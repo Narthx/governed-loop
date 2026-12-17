@@ -50,8 +50,8 @@ trade.
    merge criterion is human approval. Here it is: a fix pass followed by a
    clean adversarial pass, with heterogeneous reviewer lineages, and the human
    reserved for irreversible acts. A different autonomy boundary than anything
-   shipped, and the one that produced the field record (10-for-10 matched
-   reviews at zero refutations).
+   shipped, and the one that produced the field record (11-for-11 matched
+   reviews at zero refutations, engagement closed 2026-12-17).
 3. **The ledger as settled-outcome reputation (L4).** Policy engines log
    decisions for compliance; this ledger records settled *outcomes* and makes
    the receipt itself the reputation. No mainstream analogue.

@@ -67,7 +67,26 @@ side. The convergence is the validation.
 
 - `spec.md` — the full architecture spec (L0–L6, invariants, scaling gates)
 - `the-loop-argument-and-receipts.md` — the argument and field receipts
+  (historical draft; receipts superseded by the close-out numbers)
 - `loop-is-the-product.md` — the original thesis: precision beats volume
+  (historical draft)
+- `docs/field-costs.md` — settled provider billing, per-session attribution,
+  and the estimates-vs-settled calibration lesson
+- `docs/wind-down-report.md` — engagement close-out: final receipts, economics,
+  experiment verdict
+- `docs/field-concentration-analysis.md` — operator-class concentration and the
+  capture-surface risk on the venue's finding corpus
+- `docs/venue-differential.md` — what the producer-side loop has that the
+  venue's receiver-side governance does not
+- `docs/harness-review.md` — the honest adopt/adapt/don't-adopt review
+- `docs/prior-art-and-positioning.md` — field-standard practice vs the
+  differentiation
+- `docs/governance-forecast.md` — five dated predictions with a scorecard
+- `docs/operating-doctrine.md` — the doctrine the field instance ran under
+- `docs/stat-harness-plan.md` — scoped-and-deferred statistical testing lane
+  (threat-model recalibration included)
+- `docs/hinge-console-mockup.html` — UI mockup for the human-hinge console
+  (unwired; design exploration)
 - `examples/shrincs-review/` — working gate implementations from the field instance:
   `preflight.py` (mechanical record validation), `calibrate.py` (daily policy/requirement
   drift detection), `thrash-scan.py` (public-data identification of thrashing operators)

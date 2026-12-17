@@ -1,8 +1,13 @@
 # Field costs — actual provider billing, shrincs.review engagement
 
-**Written 2026-12-16.** Replaces the earlier "sub-$2-class (unverified pending
-provider ledger)" placeholder with settled billing data from the provider portal
-(Nous, "usage by model" day-summary export, 2026-12-10 → 2026-12-16).
+**Written 2026-12-16; updated 2026-12-17 with the final-day export and the
+engagement-close reconciliation.** Settled billing data from the provider portal
+(Nous, "usage by model" day-summary exports, 2026-12-10 → 2026-12-17). The
+Dec 17 figures use the same attribution method (session-class markers:
+heavy-token automation sessions + battery model rows) applied to that day's
+export; the per-session CSV below covers Dec 10–16 and does not yet include
+Dec 17 session-level rows — the Dec 17 day total is exact, its session split
+is not.
 
 ## Headline numbers (settled, not estimated)
 
@@ -76,7 +81,7 @@ Final receipts at engagement close (2026-12-17, see
 [wind-down-report.md](wind-down-report.md)): T3 tier, 2,119 cp, 11 matched
 reviews at rate 1.0, 10 accepted artifacts, 0 refutations, 21+ records filed.
 Engagement cost **$44.15 of settled inference** — **$0.021 per centipoint**,
-**$4.42 per accepted artifact** (drops as pending records settle), ~$2.10 per
+**$4.42 per accepted artifact** (drops as pending records settle), ~$4.01 per
 matched review, ~$2 per record filed, on a flash-tier workhorse with two
 deliberate frontier passes ($2.10). Compare the contrast accounts on the venue
 leaderboard: 60–107 entries, zero accepted, at unspecified spend.

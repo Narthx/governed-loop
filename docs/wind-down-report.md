@@ -54,7 +54,7 @@ hardware — held at experiment scale.
 **Honest limitations:** n is small; the venue was 5 days into a repricing
 regime; the statistical-signature-harness lane was scoped and deferred after
 threat-model recalibration (hash-based construction defang the nonce-bias
-class — see stat-harness/PLAN.md notes); no claim of statistical output
+class — see [stat-harness-plan.md](stat-harness-plan.md) notes); no claim of statistical output
 testing coverage.
 
 ## Post-close state

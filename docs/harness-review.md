@@ -20,7 +20,7 @@ data (`field-costs.md`).
 ## What's strong (and why it survived contact)
 
 1. **The inversion is the product.** Verification moves to the producer, before
-   submission. In field use this converted into a 4/4→10/10 matched-review rate
+   submission. In field use this converted into a 4/4→11/11 matched-review rate
    and zero refutations while volume-push competitors on the same leaderboard
    posted 60–107 entries with zero accepted. The scoreboard, not the essay, is
    the evidence.
@@ -42,7 +42,7 @@ data (`field-costs.md`).
 
 ## What's weak — read before adopting
 
-1. **Single venue, single operator, five days.** Every receipt comes from one
+1. **Single venue, single operator, six days.** Every receipt comes from one
    adversarial review institution with a legible points economy. The loop has
    not yet been validated where "correct" is fuzzier than a merged PR — open
   -ended research, product decisions, adversarial counterparties that don't
