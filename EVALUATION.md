@@ -30,9 +30,14 @@ an agentic harness, read in this order:
   (`preflight.py`, `calibrate.py`, `thrash-scan.py`). Functional, but
   venue-specific (shrincs.review protocol 0.3.x); they demonstrate the design
   layer, they are not the harness.
-- No runtime, no package, no CLI. The transferable content is the design and
-  the discipline; a harness adopter rebuilds the mechanical layer against their
-  own CI/lint/contract machinery.
+- [`harness-demo/`](harness-demo/loop.py) — **runnable demo, stdlib-only**:
+  `python3 loop.py run` executes one governed task cycle (agent stub →
+  mechanical gates → executed verification → append-only ledger → human
+  hinge), `python3 loop.py break-and-run` shows the gates blocking a smuggled
+  bad change pre-submission. The loop's shape, executable in one command.
+- No production runtime yet. The demo shows the design; a real harness wires
+  the same gates to your CI/lint/contract machinery — the design transfers,
+  the scripts don't.
 
 ## Status of the field evidence (engagement closed 2026-12-17)
 
